@@ -1,0 +1,32 @@
+{
+  "last_successful_refresh": "2026-11-30T07:12:37.222571+00:00",
+  "cpi_latest": "2026-10-01",
+  "prices_latest": "2026-10-01",
+  "drive_folder": "https://drive.google.com/drive/folders/1WI1UGcwgFKXJdqe08WI5sQTxRSI-ok33",
+  "files": [
+    {
+      "id": "1hNGKoe7Gnb2drzJK1NHbABAze1PKTTFm",
+      "name": "DATABASE PURATA HARGA 100 ITEM JAN 2019 - DIS 2022.xlsx",
+      "kind": "xlsx",
+      "sha256": "acff2e92ab5ad68ea010fa83269347a5b81ac8698d4088348c96acb32b96d69d"
+    },
+    {
+      "id": "1eSiUkRDGIDjVYNBBpgXr96c4d72sWJj_",
+      "name": "DATABASE PURATA HARGA 120  ITEM JAN 2023 - DIS 2023.xlsx",
+      "kind": "xlsx",
+      "sha256": "82086861749a1bb6f1a53c13226701971748808e614eea281072040921d3cf3a"
+    },
+    {
+      "id": "1-yiscFYuypi5-2Eo7dEHbFdj_YPsztUsuZeZ_nb2GIc",
+      "name": "DATABASE PURATA HARGA 120  ITEM JAN 2024 - FEB 2025",
+      "kind": "sheet",
+      "sha256": "5a0cacba288b79a26501a8bd33ce6a0ba234faa6bc1f1b399c794f30191e76d1"
+    },
+    {
+      "id": "1cQ4a3XrkpHUoHxNk13uhzTYFdavcxqhy8Tthe6qvdg4",
+      "name": "DATABASE PURATA HARGA 120  ITEM MAC 2025",
+      "kind": "sheet",
+      "sha256": "b31ae263779ae0f35cf7f1a66c4ebe5028ecc7527b9ece3d17a973d29987bdc0"
+    }
+  ]
+}
