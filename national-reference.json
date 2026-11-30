@@ -1,0 +1,962 @@
+{
+  "2:01": {
+    "item": "Makanan & Minuman",
+    "weight": 29.8
+  },
+  "2:02": {
+    "item": "Minuman Alkohol & Tembakau",
+    "weight": 1.9
+  },
+  "2:03": {
+    "item": "Pakaian & Kasut",
+    "weight": 2.7
+  },
+  "2:04": {
+    "item": "Perumahan, Air, Elektrik, Gas & Bahan Api Lain",
+    "weight": 23.2
+  },
+  "2:05": {
+    "item": "Hiasan, Perkakasan & Penyelenggaraan Isi Rumah",
+    "weight": 4.3
+  },
+  "2:06": {
+    "item": "Kesihatan",
+    "weight": 2.7
+  },
+  "2:07": {
+    "item": "Pengangkutan",
+    "weight": 11.3
+  },
+  "2:08": {
+    "item": "Maklumat & Komunikasi",
+    "weight": 6.6
+  },
+  "2:09": {
+    "item": "Rekreasi, Sukan & Kebudayaan",
+    "weight": 3.0
+  },
+  "2:10": {
+    "item": "Pendidikan",
+    "weight": 1.3
+  },
+  "2:11": {
+    "item": "Restoran & Perkhidmatan Penginapan",
+    "weight": 3.4
+  },
+  "2:12": {
+    "item": "Insurans & Perkhidmatan Kewangan",
+    "weight": 4.0
+  },
+  "2:13": {
+    "item": "Penjagaan Diri, Perlindungan Sosial & Pelbagai Barangan & Perkhidmatan",
+    "weight": 5.8
+  },
+  "2:overall": {
+    "item": "IHP",
+    "weight": 100.0
+  },
+  "3:001": {
+    "item": "Makanan di luar rumah",
+    "weight": 13.4
+  },
+  "3:011": {
+    "item": "Makanan di rumah",
+    "weight": 15.6
+  },
+  "3:012": {
+    "item": "Minuman bukan alkohol",
+    "weight": 0.8
+  },
+  "3:021": {
+    "item": "Minuman keras/alkohol",
+    "weight": 0.8
+  },
+  "3:023": {
+    "item": "Tembakau",
+    "weight": 1.1
+  },
+  "3:031": {
+    "item": "Pakaian",
+    "weight": 2.1
+  },
+  "3:032": {
+    "item": "Kasut",
+    "weight": 0.6
+  },
+  "3:041": {
+    "item": "Sewa sebenar untuk kediaman",
+    "weight": 17.7
+  },
+  "3:043": {
+    "item": "Penyelenggaran, pembaikan & keselamatan rumah kediaman",
+    "weight": 1.2
+  },
+  "3:044": {
+    "item": "Bekalan air & pelbagai perkhidmatan berkaitan dengan rumah kediaman",
+    "weight": 1.2
+  },
+  "3:045": {
+    "item": "Elektrik, gas & bahan api",
+    "weight": 3.1
+  },
+  "3:051": {
+    "item": "Perabot, kelengkapan & permaidani",
+    "weight": 1.5
+  },
+  "3:052": {
+    "item": "Tekstil isi rumah",
+    "weight": 0.2
+  },
+  "3:053": {
+    "item": "Perkakas isi rumah",
+    "weight": 1.1
+  },
+  "3:054": {
+    "item": "Barang kaca, pinggan mangkuk & peralatan dapur isi rumah",
+    "weight": 0.1
+  },
+  "3:055": {
+    "item": "Alat pertukangan & peralatan untuk rumah & kebun",
+    "weight": 0.2
+  },
+  "3:056": {
+    "item": "Barangan & perkhidmatan penyelenggaran isi rumah",
+    "weight": 1.2
+  },
+  "3:061": {
+    "item": "Ubat-ubatan & produk kesihatan",
+    "weight": 2.1
+  },
+  "3:062": {
+    "item": "Perkhidmatan penjagaan pesakit luar",
+    "weight": 0.5
+  },
+  "3:063": {
+    "item": "Perkhidmatan penjagaan pesakit dalam hospital",
+    "weight": 0.1
+  },
+  "3:064": {
+    "item": "Perkhidmatan kesihatan lain",
+    "weight": 0.0
+  },
+  "3:071": {
+    "item": "Pembelian kenderaan",
+    "weight": 1.6
+  },
+  "3:072": {
+    "item": "Pengurusan peralatan pengangkutan persendirian",
+    "weight": 8.9
+  },
+  "3:073": {
+    "item": "Perkhidmatan pengangkutan awam",
+    "weight": 0.7
+  },
+  "3:074": {
+    "item": "Perkhidmatan pengangkutan barangan",
+    "weight": 0.1
+  },
+  "3:081": {
+    "item": "Peralatan maklumat & komunikasi",
+    "weight": 1.2
+  },
+  "3:083": {
+    "item": "Perkhidmatan maklumat & komunikasi",
+    "weight": 5.4
+  },
+  "3:092": {
+    "item": "Barangan rekreasi lain",
+    "weight": 0.2
+  },
+  "3:093": {
+    "item": "Produk kebun & binatang peliharaan",
+    "weight": 0.5
+  },
+  "3:094": {
+    "item": "Perkhidmatan rekreasi",
+    "weight": 0.8
+  },
+  "3:095": {
+    "item": "Barangan kebudayaan",
+    "weight": 0.0
+  },
+  "3:096": {
+    "item": "Perkhidmatan kebudayaan",
+    "weight": 0.6
+  },
+  "3:097": {
+    "item": "Surat khabar, buku & alat tulis",
+    "weight": 0.4
+  },
+  "3:098": {
+    "item": "Pakej percutian",
+    "weight": 0.5
+  },
+  "3:101": {
+    "item": "Pendidikan peringkat pra sekolah & sekolah rendah",
+    "weight": 0.7
+  },
+  "3:102": {
+    "item": "Pendidikan peringkat menengah",
+    "weight": 0.1
+  },
+  "3:103": {
+    "item": "Pendidikan peringkat lepasan menengah bukan tertiari",
+    "weight": 0.2
+  },
+  "3:104": {
+    "item": "Pendidikan peringkat diploma & ke atas",
+    "weight": 0.1
+  },
+  "3:105": {
+    "item": "Pendidikan yang tidak dikelaskan mengikut peringkat",
+    "weight": 0.2
+  },
+  "3:111": {
+    "item": "Perkhidmatan penyediaan minuman",
+    "weight": 2.7
+  },
+  "3:112": {
+    "item": "Perkhidmatan penginapan",
+    "weight": 0.7
+  },
+  "3:121": {
+    "item": "Insurans",
+    "weight": 4.0
+  },
+  "3:131": {
+    "item": "Penjagaan diri",
+    "weight": 3.9
+  },
+  "3:132": {
+    "item": "Barangan peribadi lain",
+    "weight": 1.2
+  },
+  "3:133": {
+    "item": "Perlidungan sosial",
+    "weight": 0.5
+  },
+  "3:139": {
+    "item": "Lain-lain perkhidmatan",
+    "weight": 0.2
+  },
+  "5:01111": {
+    "item": "Bijirin",
+    "weight": 0.8
+  },
+  "5:01112": {
+    "item": "Tepung bijirin",
+    "weight": 0.1
+  },
+  "5:01113": {
+    "item": "Roti & produk bakeri",
+    "weight": 0.9
+  },
+  "5:01114": {
+    "item": "Bijirin sarapan",
+    "weight": 0.1
+  },
+  "5:01115": {
+    "item": "Makaroni, mi & produk pasta",
+    "weight": 0.4
+  },
+  "5:01122": {
+    "item": "Daging segar, disejukkan atau beku",
+    "weight": 1.8
+  },
+  "5:01124": {
+    "item": "Organ dalaman segar, disejukkan atau beku",
+    "weight": 0.1
+  },
+  "5:01125": {
+    "item": "Makanan tersedia dari daging dan organ dalaman",
+    "weight": 0.4
+  },
+  "5:01131": {
+    "item": "Ikan hidup, segar, sejuk & beku",
+    "weight": 2.0
+  },
+  "5:01132": {
+    "item": "Ikan yang dikeringkan dan diasinkan",
+    "weight": 0.2
+  },
+  "5:01133": {
+    "item": "Makanan tersedia dari ikan",
+    "weight": 0.3
+  },
+  "5:01134": {
+    "item": "Makanan laut lain hidup, segar, sejuk atau beku",
+    "weight": 1.4
+  },
+  "5:01135": {
+    "item": "Makanan laut lain yang dikeringkan, diasinkan",
+    "weight": 0.0
+  },
+  "5:01136": {
+    "item": "Makanan tersedia dari makanan laut lain",
+    "weight": 0.0
+  },
+  "5:01141": {
+    "item": "Susu asli & susu yang dibancuh",
+    "weight": 0.2
+  },
+  "5:01143": {
+    "item": "Lain-lain susu & krim",
+    "weight": 0.4
+  },
+  "5:01144": {
+    "item": "Susu bukan daripada sumber haiwan",
+    "weight": 0.2
+  },
+  "5:01145": {
+    "item": "Keju",
+    "weight": 0.1
+  },
+  "5:01146": {
+    "item": "Yogurt & produk seumpamanya",
+    "weight": 0.0
+  },
+  "5:01148": {
+    "item": "Telur",
+    "weight": 0.4
+  },
+  "5:01151": {
+    "item": "Minyak sayuran",
+    "weight": 0.6
+  },
+  "5:01152": {
+    "item": "Mentega & lemak & minyak lain yang dihasilkan daripada susu",
+    "weight": 0.1
+  },
+  "5:01153": {
+    "item": "Marjerin & produk seumpamanya",
+    "weight": 0.0
+  },
+  "5:01161": {
+    "item": "Kurma, buah tin & buah-buahan tropika, segar",
+    "weight": 0.5
+  },
+  "5:01162": {
+    "item": "Buah-buahan sitrus",
+    "weight": 0.2
+  },
+  "5:01163": {
+    "item": "Buah-buahan stone & pome",
+    "weight": 0.1
+  },
+  "5:01165": {
+    "item": "Buah-buahan segar lain",
+    "weight": 0.2
+  },
+  "5:01168": {
+    "item": "Kacang dengan kulit atau telah dikupas",
+    "weight": 0.0
+  },
+  "5:01169": {
+    "item": "Makanan tersedia dari buah-buahan & kacang",
+    "weight": 0.1
+  },
+  "5:01171": {
+    "item": "Sayur-sayuran berdaun atau berbatang, segar atau disejukkan",
+    "weight": 0.5
+  },
+  "5:01172": {
+    "item": "Sayur-sayuran berbuah, segar atau disejukkan",
+    "weight": 0.5
+  },
+  "5:01173": {
+    "item": "Sayur-sayuran kekacang hijau, segar atau disejukkan",
+    "weight": 0.1
+  },
+  "5:01174": {
+    "item": "Sayur-sayuran lain, segar atau disejukkan",
+    "weight": 0.5
+  },
+  "5:01175": {
+    "item": "Ubi, plantain & pisang sayuran",
+    "weight": 0.1
+  },
+  "5:01179": {
+    "item": "Makanan tersedia dari sayur-sayuran, ubi, plantain, pisang sayuran & kekacang",
+    "weight": 0.1
+  },
+  "5:01181": {
+    "item": "Gula tebu & gula bit",
+    "weight": 0.1
+  },
+  "5:01182": {
+    "item": "Lain-lain gula & pengganti gula",
+    "weight": 0.0
+  },
+  "5:01183": {
+    "item": "Jem dan madu",
+    "weight": 0.1
+  },
+  "5:01184": {
+    "item": "Mentega kacang",
+    "weight": 0.1
+  },
+  "5:01185": {
+    "item": "Coklat, koko & produk makanan berasaskan koko",
+    "weight": 0.1
+  },
+  "5:01186": {
+    "item": "Ais, aiskrim & sorbet",
+    "weight": 0.1
+  },
+  "5:01189": {
+    "item": "Lain-lain manisan gula & pencuci mulut t.t.t.l.",
+    "weight": 0.0
+  },
+  "5:01191": {
+    "item": "Makanan yang sedia dimakan",
+    "weight": 0.1
+  },
+  "5:01192": {
+    "item": "Makanan bayi",
+    "weight": 0.3
+  },
+  "5:01193": {
+    "item": "Garam, bahan perasa & sos",
+    "weight": 0.6
+  },
+  "5:01194": {
+    "item": "Rempah ratus",
+    "weight": 0.5
+  },
+  "5:01199": {
+    "item": "Produk makanan lain t.t.t.l.",
+    "weight": 0.2
+  },
+  "5:01210": {
+    "item": "Jus buah-buahan & sayur-sayuran",
+    "weight": 0.0
+  },
+  "5:01220": {
+    "item": "Kopi & pengganti kopi",
+    "weight": 0.2
+  },
+  "5:01230": {
+    "item": "Teh, mate' & produk tumbuhan lain untuk seduhan",
+    "weight": 0.1
+  },
+  "5:01240": {
+    "item": "Minuman koko",
+    "weight": 0.2
+  },
+  "5:01250": {
+    "item": "Air",
+    "weight": 0.1
+  },
+  "5:01260": {
+    "item": "Minuman ringan",
+    "weight": 0.1
+  },
+  "5:01290": {
+    "item": "Minuman tidak beralkohol lain",
+    "weight": 0.1
+  },
+  "5:02110": {
+    "item": "Arak & minuman keras",
+    "weight": 0.1
+  },
+  "5:02121": {
+    "item": "Wain daripada anggur",
+    "weight": 0.2
+  },
+  "5:02130": {
+    "item": "Bir",
+    "weight": 0.5
+  },
+  "5:02301": {
+    "item": "Rokok",
+    "weight": 1.1
+  },
+  "5:03121": {
+    "item": "Pakaian lelaki & kanak-kanak lelaki",
+    "weight": 0.8
+  },
+  "5:03122": {
+    "item": "Pakaian wanita & kanak-kanak perempuan",
+    "weight": 0.7
+  },
+  "5:03123": {
+    "item": "Pakaian bayi (di bawah umur 2 tahun)",
+    "weight": 0.0
+  },
+  "5:03124": {
+    "item": "Pakaian seragam sekolah",
+    "weight": 0.1
+  },
+  "5:03125": {
+    "item": "Pakaian uniseks",
+    "weight": 0.3
+  },
+  "5:03131": {
+    "item": "Lain-lain jenis pakaian",
+    "weight": 0.1
+  },
+  "5:03141": {
+    "item": "Pencucian pakaian",
+    "weight": 0.1
+  },
+  "5:03142": {
+    "item": "Pembaikan, menjahit & sewaan pakaian",
+    "weight": 0.0
+  },
+  "5:03211": {
+    "item": "Kasut lelaki",
+    "weight": 0.2
+  },
+  "5:03212": {
+    "item": "Kasut perempuan",
+    "weight": 0.1
+  },
+  "5:03213": {
+    "item": "Kasut bayi & kanak-kanak",
+    "weight": 0.0
+  },
+  "5:03214": {
+    "item": "Kasut uniseks",
+    "weight": 0.3
+  },
+  "5:04110": {
+    "item": "Sewa sebenar yang dibayar oleh penyewa",
+    "weight": 17.7
+  },
+  "5:04311": {
+    "item": "Bahan-bahan untuk pembaikan & penyelenggaraan rumah kediaman",
+    "weight": 0.4
+  },
+  "5:04320": {
+    "item": "Bayaran perkhidmatan penyelenggaraan, pembaikan & keselamatan rumah kediaman",
+    "weight": 0.8
+  },
+  "5:04411": {
+    "item": "Bekalan air melalui sistem rangkaian",
+    "weight": 0.9
+  },
+  "5:04431": {
+    "item": "Pembetungan bersistem",
+    "weight": 0.2
+  },
+  "5:04441": {
+    "item": "Caj penyelenggaraan untuk rumah bertingkat",
+    "weight": 0.1
+  },
+  "5:04510": {
+    "item": "Bekalan elektrik daripada semua sumber",
+    "weight": 2.7
+  },
+  "5:04522": {
+    "item": "Gas",
+    "weight": 0.4
+  },
+  "5:05111": {
+    "item": "Perabot isi rumah",
+    "weight": 1.1
+  },
+  "5:05113": {
+    "item": "Kelengkapan lampu",
+    "weight": 0.0
+  },
+  "5:05114": {
+    "item": "Permaidani, tikar & hiasan",
+    "weight": 0.4
+  },
+  "5:05211": {
+    "item": "Fabrik kelengkapan & langsir",
+    "weight": 0.1
+  },
+  "5:05212": {
+    "item": "Linen katil & kelengkapan tidur",
+    "weight": 0.1
+  },
+  "5:05213": {
+    "item": "Alas meja & bilik air",
+    "weight": 0.0
+  },
+  "5:05311": {
+    "item": "Perkakasan utama dapur",
+    "weight": 0.4
+  },
+  "5:05312": {
+    "item": "Perkakasan mencuci utama",
+    "weight": 0.1
+  },
+  "5:05313": {
+    "item": "Pemanas & penghawa dingin",
+    "weight": 0.1
+  },
+  "5:05314": {
+    "item": "Perkakasan pembersihan",
+    "weight": 0.1
+  },
+  "5:05319": {
+    "item": "Lain-lain perkakasan utama isi rumah",
+    "weight": 0.1
+  },
+  "5:05321": {
+    "item": "Perkakasan elektrik kecil untuk memasak & memproses makanan",
+    "weight": 0.1
+  },
+  "5:05329": {
+    "item": "Perkakasan elektrik kecil isi rumah yang lain",
+    "weight": 0.1
+  },
+  "5:05330": {
+    "item": "Pembaikan, pemasangan & sewa perkakas isi rumah",
+    "weight": 0.1
+  },
+  "5:05401": {
+    "item": "Barang kaca & barang seramik",
+    "weight": 0.0
+  },
+  "5:05403": {
+    "item": "Peralatan & barang keperluan dapur",
+    "weight": 0.1
+  },
+  "5:05510": {
+    "item": "Alat-alat & peralatan bermotor",
+    "weight": 0.1
+  },
+  "5:05522": {
+    "item": "Pelbagai aksesori",
+    "weight": 0.1
+  },
+  "5:05611": {
+    "item": "Produk pencuci & penyelenggaraan",
+    "weight": 0.7
+  },
+  "5:05619": {
+    "item": "Barang-barang isi rumah tidak tahan lama lain",
+    "weight": 0.2
+  },
+  "5:05621": {
+    "item": "Perkhidmatan domestik oleh kakitangan yang dibayar",
+    "weight": 0.3
+  },
+  "5:06111": {
+    "item": "Ubat-ubatan, vaksin & produk farmaseutikal lain",
+    "weight": 0.4
+  },
+  "5:06112": {
+    "item": "Ubat-ubatan herba & produk homeopati",
+    "weight": 0.1
+  },
+  "5:06113": {
+    "item": "Supplemen kesihatan",
+    "weight": 0.7
+  },
+  "5:06121": {
+    "item": "Produk diagnostik perubatan",
+    "weight": 0.2
+  },
+  "5:06122": {
+    "item": "Alat pencegahan & pelindung",
+    "weight": 0.3
+  },
+  "5:06123": {
+    "item": "Peralatan rawatan untuk kegunaan peribadi",
+    "weight": 0.2
+  },
+  "5:06131": {
+    "item": "Alat bantu untuk penglihatan",
+    "weight": 0.1
+  },
+  "5:06133": {
+    "item": "Alat bantu untuk mobiliti & kehidupan seharian",
+    "weight": 0.1
+  },
+  "5:06229": {
+    "item": "Perkhidmatan pergigian pesakit luar yang lain",
+    "weight": 0.2
+  },
+  "5:06231": {
+    "item": "Perkhidmatan kuratif & pemulihan pesakit luar (tidak termasuk perkhidmatan pergigian)",
+    "weight": 0.3
+  },
+  "5:06310": {
+    "item": "Perkhidmatan kuratif & pemulihan pesakit dalam",
+    "weight": 0.1
+  },
+  "5:06320": {
+    "item": "Perkhidmatan rawatan jangka panjang pesakit dalam",
+    "weight": 0.0
+  },
+  "5:06410": {
+    "item": "Perkhidmatan pengimejan diagnostik & perkhidmatan makmal perubatan",
+    "weight": 0.0
+  },
+  "5:07111": {
+    "item": "Kereta",
+    "weight": 1.2
+  },
+  "5:07112": {
+    "item": "Kereta terpakai",
+    "weight": 0.2
+  },
+  "5:07120": {
+    "item": "Motosikal",
+    "weight": 0.1
+  },
+  "5:07130": {
+    "item": "Basikal",
+    "weight": 0.1
+  },
+  "5:07211": {
+    "item": "Tayar",
+    "weight": 0.4
+  },
+  "5:07212": {
+    "item": "Alat ganti untuk kelengkapan pengangkutan persendirian",
+    "weight": 0.1
+  },
+  "5:07213": {
+    "item": "Aksesori untuk kelengkapan pengangkutan persendirian",
+    "weight": 0.1
+  },
+  "5:07221": {
+    "item": "Diesel",
+    "weight": 0.2
+  },
+  "5:07222": {
+    "item": "Petrol",
+    "weight": 5.5
+  },
+  "5:07224": {
+    "item": "Pelincir",
+    "weight": 0.2
+  },
+  "5:07230": {
+    "item": "Penyelenggaraan & pembaikan kelengkapan kenderaan persendirian",
+    "weight": 1.8
+  },
+  "5:07241": {
+    "item": "Perkhidmatan parking",
+    "weight": 0.1
+  },
+  "5:07242": {
+    "item": "Fasiliti tol",
+    "weight": 0.3
+  },
+  "5:07243": {
+    "item": "Kelas memandu & lesen",
+    "weight": 0.2
+  },
+  "5:07311": {
+    "item": "Pengangkutan penumpang menggunakan kereta api",
+    "weight": 0.1
+  },
+  "5:07321": {
+    "item": "Pengangkutan penumpang menggunakan bas & koc",
+    "weight": 0.0
+  },
+  "5:07323": {
+    "item": "Pengangkutan penumpang bagi pelajar pergi & balik sekolah",
+    "weight": 0.2
+  },
+  "5:07329": {
+    "item": "Pengangkutan penumpang lain menggunakan jalan raya",
+    "weight": 0.2
+  },
+  "5:07331": {
+    "item": "Pengangkutan penumpang melalui udara, domestik",
+    "weight": 0.1
+  },
+  "5:07332": {
+    "item": "Pengangkutan penumpang melalui udara, antarabangsa",
+    "weight": 0.1
+  },
+  "5:07340": {
+    "item": "Pengangkutan penumpang melalui laut & air",
+    "weight": 0.0
+  },
+  "5:07492": {
+    "item": "Penghantaran barangan",
+    "weight": 0.1
+  },
+  "5:08120": {
+    "item": "Peralatan telefon bimbit",
+    "weight": 0.6
+  },
+  "5:08131": {
+    "item": "Komputer, komputer riba & tablet",
+    "weight": 0.3
+  },
+  "5:08140": {
+    "item": "Peralatan untuk penerimaan, rakaman & penghasilan suara & penglihatan",
+    "weight": 0.2
+  },
+  "5:08191": {
+    "item": "Peralatan maklumat & komunikasi lain",
+    "weight": 0.1
+  },
+  "5:08320": {
+    "item": "Perkhidmatan komunikasi mudah alih",
+    "weight": 2.7
+  },
+  "5:08330": {
+    "item": "Perkhidmatan penyediaan akses internet",
+    "weight": 0.9
+  },
+  "5:08340": {
+    "item": "Pakej perkhidmatan telekomunikasi",
+    "weight": 1.0
+  },
+  "5:08392": {
+    "item": "Langganan kandungan audio-visual, perkhidmatan streaming & penyewaan kandungan audio-visual",
+    "weight": 0.8
+  },
+  "5:09211": {
+    "item": "Permainan komputer video, konsol permainan, aplikasi permainan & perisian",
+    "weight": 0.1
+  },
+  "5:09212": {
+    "item": "Lain-lain permainan, mainan & hobi",
+    "weight": 0.1
+  },
+  "5:09221": {
+    "item": "Kelengkapan untuk bersukan",
+    "weight": 0.1
+  },
+  "5:09311": {
+    "item": "Produk kebun",
+    "weight": 0.1
+  },
+  "5:09312": {
+    "item": "Tanaman, benih & bunga",
+    "weight": 0.1
+  },
+  "5:09321": {
+    "item": "Pembelian binatang peliharaan",
+    "weight": 0.0
+  },
+  "5:09322": {
+    "item": "Produk untuk binatang peliharaan & binatang isi rumah yang lain",
+    "weight": 0.3
+  },
+  "5:09450": {
+    "item": "Veterinar & lain-lain perkhidmatan untuk binatang peliharaan",
+    "weight": 0.1
+  },
+  "5:09461": {
+    "item": "Perkhidmatan rekreasi & riadah",
+    "weight": 0.4
+  },
+  "5:09462": {
+    "item": "Perkhidmatan sukan - latihan",
+    "weight": 0.1
+  },
+  "5:09463": {
+    "item": "Perkhidmatan sukan - kehadiran",
+    "weight": 0.2
+  },
+  "5:09510": {
+    "item": "Alat muzik",
+    "weight": 0.0
+  },
+  "5:09610": {
+    "item": "Perkhidmatan yang disediakan oleh panggung wayang",
+    "weight": 0.4
+  },
+  "5:09620": {
+    "item": "Perkhidmatan yang disediakan oleh muzium",
+    "weight": 0.2
+  },
+  "5:09711": {
+    "item": "Buku pendidikan & buku teks",
+    "weight": 0.0
+  },
+  "5:09721": {
+    "item": "Surat khabar",
+    "weight": 0.1
+  },
+  "5:09740": {
+    "item": "Alat tulis & bahan lukisan",
+    "weight": 0.3
+  },
+  "5:09800": {
+    "item": "Pakej percutian",
+    "weight": 0.5
+  },
+  "5:10101": {
+    "item": "Pendidikan pra sekolah",
+    "weight": 0.4
+  },
+  "5:10102": {
+    "item": "Pendidikan sekolah rendah",
+    "weight": 0.3
+  },
+  "5:10200": {
+    "item": "Pendidikan peringkat menengah",
+    "weight": 0.1
+  },
+  "5:10300": {
+    "item": "Pendidikan peringkat lepasan menengah bukan tertiari",
+    "weight": 0.2
+  },
+  "5:10400": {
+    "item": "Pendidikan peringkat diploma & ke atas",
+    "weight": 0.1
+  },
+  "5:10502": {
+    "item": "Pendidikan lain yang tidak dikelaskan mengikut peringkat",
+    "weight": 0.2
+  },
+  "5:11111": {
+    "item": "Restoran, kafe & seumpamanya",
+    "weight": 2.7
+  },
+  "5:11201": {
+    "item": "Hotel",
+    "weight": 0.6
+  },
+  "5:11202": {
+    "item": "Pusat percutian & perkhidmatan penginapan seumpanya",
+    "weight": 0.1
+  },
+  "5:12120": {
+    "item": "Insurans berkaitan dengan kesihatan",
+    "weight": 1.2
+  },
+  "5:12141": {
+    "item": "Insurans pengangkutan persendirian",
+    "weight": 2.8
+  },
+  "5:12220": {
+    "item": "Caj eksplisit oleh syarikat pengambilan deposit",
+    "weight": 0.2
+  },
+  "5:13120": {
+    "item": "Lain-lain perkakas, artikel & produk untuk penjagaan diri",
+    "weight": 3.2
+  },
+  "5:13131": {
+    "item": "Mendandan rambut",
+    "weight": 0.3
+  },
+  "5:13132": {
+    "item": "Rawatan dandanan peribadi",
+    "weight": 0.4
+  },
+  "5:13211": {
+    "item": "Barang kemas & jam tangan",
+    "weight": 0.8
+  },
+  "5:13220": {
+    "item": "Artikel pemujaan & artikel untuk perayaan keagamaan & ritual",
+    "weight": 0.2
+  },
+  "5:13291": {
+    "item": "Barang peribadi lain t.t.t.l.",
+    "weight": 0.2
+  },
+  "5:13301": {
+    "item": "Perkhidmatan penjagaan kanak-kanak",
+    "weight": 0.5
+  },
+  "5:13909": {
+    "item": "Lain-lain perkhidmatan t.t.t.l.",
+    "weight": 0.2
+  }
+}
