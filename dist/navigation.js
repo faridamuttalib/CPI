@@ -44,3 +44,31 @@ document.querySelectorAll('[role="tab"]').forEach((b,i,all)=>b.addEventListener(
 addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==nationalFrame.contentWindow||e.data?.type!=='national-size')return;let h=Number(e.data.height);if(Number.isFinite(h))nationalFrame.style.height=Math.min(Math.max(h,800),40000)+'px';});
 const shellObserver=new MutationObserver(()=>{if(activePage==='national'&&document.getElementById('title').textContent!=='National CPI')showPage('national');});shellObserver.observe(document.getElementById('title'),{childList:true});showPage('national');
 fetch('update-status.json').then(r=>r.json()).then(d=>{if(activePage==='national')document.getElementById('status').textContent='DOSM data through '+new Date(d.cpi_latest+'T00:00:00').toLocaleDateString('en-MY',{month:'short',year:'numeric'});}).catch(()=>{});
+
+// Annual snapshot uses published DOSM rates directly.
+function useOfficialAnnualInflation(){
+ const frame=document.getElementById('nationalFrame'),w=frame.contentWindow,d=frame.contentDocument;
+ if(!d||d.getElementById('official-annual-note'))return;
+ const table=d.getElementById('heatmapTable');if(!table)return;
+ const note=d.createElement('p');note.id='official-annual-note';note.style.cssText='font-size:13px;line-height:1.6;color:var(--muted);margin-top:12px';table.parentElement.append(note);
+ const series=[['overall','★ Headline CPI (IHP)'],['01','Food & Bev'],['02','Alcohol & Tobacco'],['03','Clothing'],['04','Housing & Utilities'],['05','Furnishings'],['06','Health'],['07','Transport'],['08','Info & Comm'],['09','Recreation'],['10','Education'],['11','Restaurant & Hotel'],['12','Insurance & Finance'],['13','Personal Care & Others']];
+ let data=null,years=[],failed=false;
+ function render(){
+  const head=d.getElementById('heatmapHead'),body=d.getElementById('heatmapBody');head.replaceChildren();body.replaceChildren();
+  if(!data){note.textContent=failed?'Official annual inflation data could not be loaded. Please reload; calculated substitutes are not shown.':'Loading official DOSM annual inflation…';return;}
+  const hr=d.createElement('tr');['Division',...years].forEach(label=>{const c=d.createElement('th');c.textContent=label;if(label!=='Division')c.style.textAlign='center';hr.append(c);});head.append(hr);
+  series.forEach(([code,label])=>{const tr=d.createElement('tr'),name=d.createElement('td');name.textContent=label;name.style.cssText='white-space:nowrap;font-size:10px;color:var(--text)';if(code==='overall'){tr.style.cssText='background:rgba(0,59,113,.06);font-weight:700;border-top:1px solid var(--accent);border-bottom:1px solid var(--accent)';name.style.color='var(--accent)';}tr.append(name);
+   years.forEach(year=>{const v=data.get(year+'|'+code),td=d.createElement('td');td.textContent=(v===0?0:v).toFixed(1)+'%';const a=v>5?.8:v>3?.55:v>1?.25:v>0?.1:v< -1?.45:v<0?.2:.1;const rgb=v>0?'239,68,68':v<0?'16,185,129':'100,116,139';td.style.cssText='text-align:center;font-size:10px;color:var(--text);background:rgba('+rgb+','+a+')';tr.append(td);});body.append(tr);
+  });
+  note.textContent='Source: DOSM annual CPI inflation by division (2-digit). Published annual rates, used directly without recalculation from monthly indices. Coverage: '+years[0]+'–'+years.at(-1)+'.';
+ }
+ w.renderHeatmap=render;render();
+ fetch('cpi_2d_annual_inflation.csv').then(r=>{if(!r.ok)throw Error('Annual inflation download failed');return r.text();}).then(text=>{
+  const lines=text.trim().replace(/^\uFEFF/,'').split(/\r?\n/);if(lines.shift()!=='date,division,inflation')throw Error('Unexpected annual inflation schema');
+  const values=new Map(),allYears=new Set();for(const line of lines){const [date,code,rate]=line.split(','),year=date?.slice(0,4),v=Number(rate);if(!date||!/^\d{4}-01-01$/.test(date)||rate===''||!Number.isFinite(v))throw Error('Invalid annual inflation observation');const key=year+'|'+code;if(values.has(key))throw Error('Duplicate annual inflation');values.set(key,v);if(Number(year)>=2011&&code==='overall')allYears.add(year);}
+  years=[...allYears].sort();if(!years.length)throw Error('Annual inflation missing');for(let y=2011;y<=Number(years.at(-1));y++)for(const [code]of series)if(!values.has(y+'|'+code))throw Error('Annual coverage incomplete');
+  data=values;render();
+ }).catch(e=>{failed=true;data=null;render();console.error(e);});
+}
+document.getElementById('nationalFrame').addEventListener('load',useOfficialAnnualInflation);
+if(document.getElementById('nationalFrame').contentDocument?.readyState==='complete')useOfficialAnnualInflation();
