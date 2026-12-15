@@ -4,7 +4,7 @@ function enhanceStateTable(){const document=nationalFrame.contentDocument;if(!do
  const table=document.getElementById('state-cpi-table');
  if(!table||document.getElementById('state-table-theme'))return;
  const card=table.parentElement;card.id='annual-state-card';
- const footer=document.querySelector('.watermark');if(footer)document.body.append(footer);
+ document.querySelector('.watermark')?.remove();
  const style=document.createElement('style');style.id='state-table-theme';
  style.textContent=`
  #annual-state-card{padding:22px;margin-top:24px!important;overflow:visible!important}
@@ -24,8 +24,7 @@ function enhanceStateTable(){const document=nationalFrame.contentDocument;if(!do
  .state-row-toggle{display:flex;align-items:flex-start;gap:9px;width:100%;border:0;background:transparent;color:var(--text);text-align:left;font:inherit;line-height:1.5;padding:0!important;cursor:pointer}
  .state-row-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
  .state-row-toggle .state-caret{color:var(--accent);width:14px;flex:none}
- .watermark{margin:32px 0 12px;padding:20px 12px;border-top:1px solid var(--border);color:var(--muted);font:12px/1.8 'DM Sans',sans-serif;text-align:center}
- .watermark span{font-size:12px!important}
+ body{padding-bottom:0!important;margin-bottom:0!important}
  `;document.head.append(style);
  const help=document.createElement('p');help.className='state-table-help';help.textContent='13 main categories shown by default, plus Total. Select a category to show or hide its subgroups. Annual change (%); historical reference through 2025.';table.before(help);
  const scroll=document.createElement('div');scroll.className='state-table-scroll';table.before(scroll);scroll.append(table);
