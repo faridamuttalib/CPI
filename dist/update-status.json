@@ -1,5 +1,5 @@
 {
-  "last_successful_refresh": "2026-12-01T02:25:55.409260+00:00",
+  "last_successful_refresh": "2026-12-17T13:05:02.072697+00:00",
   "cpi_latest": "2026-10-01",
   "prices_latest": "2026-10-01",
   "annual_inflation_latest": 2025,
@@ -21,13 +21,13 @@
       "id": "1-yiscFYuypi5-2Eo7dEHbFdj_YPsztUsuZeZ_nb2GIc",
       "name": "DATABASE PURATA HARGA 120  ITEM JAN 2024 - FEB 2025",
       "kind": "sheet",
-      "sha256": "23372b024cc9fefbfafac50ac784fffdd4edda54d2cf4aff819bcb4559fb18b9"
+      "sha256": "3ba8ed1c7e8f5e3e69a1c5bafe6403c31cf8d1bdf2267458dd794d6a7a8c01e9"
     },
     {
       "id": "1cQ4a3XrkpHUoHxNk13uhzTYFdavcxqhy8Tthe6qvdg4",
       "name": "DATABASE PURATA HARGA 120  ITEM MAC 2025",
       "kind": "sheet",
-      "sha256": "2a080ff0c54ef6021e452f7402ec3e808b53a93df7d4efba52933a17c176132f"
+      "sha256": "49984336bd0481970342eaa0a60998bb8439f198d487e129be58cfbf1f5fedd9"
     }
   ]
 }
