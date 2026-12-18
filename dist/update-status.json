@@ -1,7 +1,7 @@
 {
-  "last_successful_refresh": "2026-12-17T13:05:02.072697+00:00",
-  "cpi_latest": "2026-10-01",
-  "prices_latest": "2026-10-01",
+  "last_successful_refresh": "2026-12-18T12:45:56.887571+00:00",
+  "cpi_latest": "2026-11-01",
+  "prices_latest": "2026-11-01",
   "annual_inflation_latest": 2025,
   "drive_folder": "https://drive.google.com/drive/folders/1WI1UGcwgFKXJdqe08WI5sQTxRSI-ok33",
   "files": [
@@ -21,13 +21,13 @@
       "id": "1-yiscFYuypi5-2Eo7dEHbFdj_YPsztUsuZeZ_nb2GIc",
       "name": "DATABASE PURATA HARGA 120  ITEM JAN 2024 - FEB 2025",
       "kind": "sheet",
-      "sha256": "3ba8ed1c7e8f5e3e69a1c5bafe6403c31cf8d1bdf2267458dd794d6a7a8c01e9"
+      "sha256": "e74db257224cc3b8d9b20eb2af296b2c4dd64bda2819e07e7c44562cde7bf602"
     },
     {
       "id": "1cQ4a3XrkpHUoHxNk13uhzTYFdavcxqhy8Tthe6qvdg4",
       "name": "DATABASE PURATA HARGA 120  ITEM MAC 2025",
       "kind": "sheet",
-      "sha256": "49984336bd0481970342eaa0a60998bb8439f198d487e129be58cfbf1f5fedd9"
+      "sha256": "d992c5fb9df8bc6cb3d5097035b9321ab8df1eb2fdb400533efc98b10528cfd1"
     }
   ]
 }
